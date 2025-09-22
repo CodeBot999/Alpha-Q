@@ -59,3 +59,44 @@ This platform ensures transparency, encourages sustainable practices, and improv
 
 ---
 
+
+## Usage
+
+- **Login:** Use demo credentials provided or set up your own in `localStorage`.
+- **Report Waste:** Access ‘Scan & Upload’ to file a new report with a photo and optional location.
+- **Complete Tutorials:** Earn points by learning and answering quizzes.
+- **Shop:** Add eco-products to your cart, apply points as discounts, and simulate checkout.
+- **Submit Complaints:** Register issues regarding missed pickups or unsatisfactory services.
+- **Earn Rewards:** Actions grant points. Track and redeem them from your profile.
+- **Contact Helpdesk:** Available via the ‘Help’ section for support or emergencies.
+
+
+---
+
+
+
+---
+
+## Future Enhancements
+
+- Backend integration for real-time updates and authentication
+- Mobile app version (React Native)
+- IoT device integration for live waste tracking
+- Multilingual support (Telugu, Hindi, English)
+- Community project initiatives and reward exchanges
+- Integration with tax/utility bill discounts
+
+---
+
+## Contact
+
+**Greater Visakhapatnam Municipal Corporation (GVMC):**  
+- Email: support@gvmc.gov.in  
+- Phone: +91 891 274 8000  
+- Official Website: https://www.gvmc.gov.in
+
+_For technical or code-related queries, open an issue in this repository._
+
+---
+
+*Built with purpose during Smart India Hackathon for GVMC, Visakhapatnam.*
