@@ -9,10 +9,7 @@ This project is a **Government of India Smart City Hackathon (SIH) solution** de
 - [Project Overview](#project-overview)
 - [Features](#features)
 - [Technology Stack](#technology-stack)
-- [Installation](#installation)
 - [Usage](#usage)
-- [File Structure](#file-structure)
-- [How To Contribute](#how-to-contribute)
 - [Future Enhancements](#future-enhancements)
 - [Contact](#contact)
 
@@ -69,9 +66,6 @@ This platform ensures transparency, encourages sustainable practices, and improv
 - **Submit Complaints:** Register issues regarding missed pickups or unsatisfactory services.
 - **Earn Rewards:** Actions grant points. Track and redeem them from your profile.
 - **Contact Helpdesk:** Available via the ‘Help’ section for support or emergencies.
-
-
----
 
 
 
