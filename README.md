@@ -59,7 +59,3 @@ This platform ensures transparency, encourages sustainable practices, and improv
 
 ---
 
-## Installation
-
-1. **Clone the repository:**
-
