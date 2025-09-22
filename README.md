@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+# GVMC Citizen Portal - Waste Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a **Government of India Smart City Hackathon (SIH) solution** developed for the Greater Visakhapatnam Municipal Corporation (GVMC). It is a comprehensive citizen-facing web application aimed at facilitating effective and transparent waste management in Visakhapatnam.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Table of Contents
 
-### `npm start`
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Technology Stack](#technology-stack)
+- [Installation](#installation)
+- [Usage](#usage)
+- [File Structure](#file-structure)
+- [How To Contribute](#how-to-contribute)
+- [Future Enhancements](#future-enhancements)
+- [Contact](#contact)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Overview
 
-### `npm test`
+GVMC Citizen Portal is designed to empower Visakhapatnam residents to actively participate in city waste management by:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Reporting street and drain waste issues with photos and location,
+- Accessing educational tutorials on waste segregation and hygiene,
+- Purchasing eco-friendly waste management products,
+- Filing complaints about service issues,
+- Tracking personal impact and earning government incentives through a points-based rewards system,
+- Accessing help and emergency contacts easily.
 
-### `npm run build`
+This platform ensures transparency, encourages sustainable practices, and improves communication between citizens and GVMC authorities.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Secure Login:** Supports multiple users with personalized dashboards.
+- **Interactive Dashboard:** Easy access to key functionalities via tiles.
+- **Scan & Upload:** Capture and upload waste issue reports with tracking.
+- **Tutorials:** Structured, easy-to-follow learning modules with points rewards.
+- **Shop:** Purchase certified eco-products with cart and points redemption.
+- **Complaints:** User-friendly complaint registration with status tracking.
+- **Profile Management:** Update personal details, track points, and achievements.
+- **Help & Contact:** Emergency numbers, FAQs, and support query submission.
+- **Points System:** Earn and redeem points for active participation.
+- **Responsive Design:** Optimized for mobile devices, tablets, and desktops.
+- **Clean UI/UX:** Designed to meet government standards and accessibility.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Technology Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- **Frontend:** React.js with Bootstrap 5 and FontAwesome for icons.
+- **State Management:** React hooks with localStorage persistence.
+- **Styling:** Bootstrap 5, custom CSS within components.
+- **Data Storage:** Browser `localStorage` for user data simulation.
+- **Deployment:** Compatible with standard React deployment environments.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Installation
 
-## Learn More
+1. **Clone the repository:**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
